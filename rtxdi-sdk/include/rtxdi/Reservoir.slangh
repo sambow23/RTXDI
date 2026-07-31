@@ -14,8 +14,8 @@
 #include "RtxdiHelpers.slangh"
 
 #define RTXDI_INVALID_LIGHT_INDEX 0xffff
-#define RTXDI_INVALID_PORTAL_INDEX 7
-#define RTXDI_MAX_PORTAL_COUNT 2
+#define RTXDI_INVALID_PORTAL_INDEX 15
+#define RTXDI_MAX_PORTAL_COUNT 4
 #define RESTIR_GI_FLAG_OCCLUDED_SAMPLE (0x1 << 29)
 #define RESTIR_GI_INVALID_INDIRECT_LIGHT_PORTAL_ID 0x2
 // Note: Clamped to a value slightly lower than the float16 maximum to avoid infinities when storing
